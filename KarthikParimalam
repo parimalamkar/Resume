@@ -1,0 +1,188 @@
+NAME : Karthik Parimalam 
+
+Email: parimalamkar@gmail.com, Phone: 8610059365
+
+Career Objective 
+IT Professional with Masters in Computer Science offering over 15+ years’ of experience in designing & developing ETL mappings in IDMC, Informatica, UNIX Program, Data modelling and executing complex SQL queries, Database testing in Oracle, SQL Server, Snowflake Tables with ETL mappings etc.  Well versed in working with ETL tool Informatica 10.4 and IDMC, cloud-based data platform. Ability to analyse difficult situations, prioritize sensitivity and project requirements. Expertise in establishing project plans, analysing risk assessment, and implementing special project planning techniques and taking ownership of completing milestones. Possess extensive experience in client applications design and in BI projects.
+
+Experience Summary  
+•	Experience in designing and developing ETL mappings in IICS, IDMC, Informatica 10.5.2
+•	Experience in Working with ETL Cloud tool IDMC, Informatica Cloud Data Quality
+•	Optimal use of ETL tools (Snowflake, IDMC, Informatica 10.5.2)  for extracting data from multiple sources, transforming it as required, and loading it into Target Systems.
+•	Expertise in UNIX Shell Programming, SQL.
+•	Expertise database testing by executing complex SQL queries on Oracle Tables to test the ETL mappings, Snowflake.
+•	LEAD played with problem solving and trouble-shooting capabilities and a good leader with leadership qualities.
+•	Extensive experience in client applications design and BI projects. I have played various roles from developer to lead covering all phases of project development including business requirements analysis, design, development, testing.
+
+Career Profile
+Dates	Organization	Role
+Oct,2025	Derisk360	Data Engineer
+Oct,2015 – Oct,2024	HCL Tech	Technical Manager
+Sep,2012– Oct,2015	TATA Consultancy Services	AST
+Apr,2011- Jul,2012	Cognizant Technology Solutions	Associate
+Apr,2010 – Mar,2011	Hexaware Technologies LTD	Sr. Software Engineer
+Jun2006 – Mar2010	USTechnology	SW Engineer
+
+Technology
+Below is a list of important hardware, software products, tools and methods that I have worked with.
+
+Hardware	Software Products	Tools	Methods
+Windows 9x,NT, 2000,XP;Unix
+	Oracle 10g, Unix shell scripting, Salesforce ,MS Access, Tableau	Informatica 10.4,  IICS, IDQ
+Python,
+Snowflake	SDLC
+
+
+
+
+
+
+
+Personal Details
+Date Of Birth	06-Nov-1977
+Sex	Male
+Nationality	Indian
+Marital Status	Married
+Location	Chennai
+Permanent Address	659A/F2, 5th Main Road,
+Ram Nagar, Madipakkam,
+Chennai
+
+Qualifications
+	
+Degree and Date	Institute	Major and Specialization
+Master of Computer Applications, Apr - 2003	Annamalai University	Computer Applications
+Bachelor of Science	AVVM Poondi, Thanjavur	Computer Science
+
+
+Assignments:
+
+Present Project 	RBS
+Customer	NATWEST Group
+Period	Oct 2025 
+Description	Work on a Financial Crime Investigator / Anti-Money Laundering (AML) data integration project focused on ingesting, transforming, and loading large volumes of transactional and customer data from multiple source systems into an enterprise data warehouse. Designed and implemented robust ETL pipelines to support fraud detection, sanctions screening, and regulatory reporting, Optimized ETL performance for high-volume data loads, implemented incremental and historical loads, and ensured data reconciliation and auditability. Collaborated closely with business analysts, compliance teams, and downstream reporting teams to support investigations, alerts, and regulatory submissions.
+Role	Data Engineer 
+Technical Platform	Database: SQL Server, Oracle, FF, Snowflake, 
+ETL –Informatica 10.5.2, Python, IDMC, Infomatica BDM, Unix.
+Responsibilities	•	Analysed and developed the business rules with providing technical solution in ETL Cloud tool BDM, Snowflake, IDMC, Informatica 10.5.2.
+•	Analysed the change request raised for the enhancements where implemented ETL Cloud tool BDM, Snowflake, IDMC, Informatica 10.5.2.
+•	Preparing the solution definition document
+•	Coding and Unit Testing, System Test Support
+•	UAT(User Acceptance Test) Support (UAT is a near Production Environment)
+
+
+Project 	HCL- Merck
+Customer	Merck.
+Period	Apr 2019 to Oct 2024
+Description	AHMCM: Data from different country will be collected as per the standard ETL template provided to those countries, where Salesforce service will put the data from a common shared location and placed them in country specific folder of the IDMC, & informatica 10.4. IDMC used to build new data intergation and support data architecture, ensuring smooth collaboration between technical and business teams for resolving data issues. Some yearly files put into AWS S3 bucket where segregated by using snowflake and python pandas for processing fast. 
+Darwin: Multiple source system involved in the Darwin data integration part and the ETL process will extract the data from multiple source, loaded into the staging and ODS layer. Using PL/SQL procedure the data will be process from ODS to DW layer based on the business needs created in the Schema. Once the ODS data load process complete then the view have the data in the DW layer from the ETL process involved to generate the files and shared to customer.
+Role	Technical Manager 
+Technical Platform	Database: SQL Server, Oracle, Salesforce, FF, Snowflake, 
+ETL – IDMC, ICDQ, Informatica 10.4, Python, Testing, Unix.
+Responsibilities	•	Analysed and developed the business rules with providing technical solution in ETL Cloud tool IDMC, Informatica 10.4.
+•	Analysed the change request raised for the enhancements where implemented ETL Cloud tool IDMC, Informatica 10.4.
+•	Preparing the solution definition document
+•	Coding and Unit Testing, System Test Support
+•	UAT(User Acceptance Test) Support (UAT is a near Production Environment)
+Customer	NISSAN Inc.
+Period	Oct 2015 to Apr 2019
+Description	NISSAN (UK) Mainframe migration into ETL (informatica), enhancements are needed for the NISSAN due to slow process in MF. Report was generated as per Dashboard in Tableau 9.3
+NCI (CAN) Campaign Management System is used to support the compliance of Transport Canada regulation enhancement to the motor vehicle safety act. as large amount of Campaign / Recall information are collected and processed by Nissan Canada Incorporated Quality Assurance department manually.
+Role	Sr. Tech Developer 
+Technical Platform	Database: SQL Server, Oracle, FF, Teradata, unix
+ETL - Manual Testing, Tableau 10.3
+Responsibilities	•	Analyzed and developed the problems raised by business and providing technical solution.
+•	Analyzed and developed the Change request raised for the enhancements.
+•	Preparing the solution definition document
+•	Coding and Unit Testing
+•	System Test Support
+•	UAT(User Acceptance Test) Support (UAT is a near Production Environment)
+
+Present Project 	TATA Consultancy Services
+Customer	DELTA Airlines
+Period	Aug 2014 to Oct 2015
+Description	The Aviation Maintenance Technical Engineer (AMTE) Program takes you through the basics of aircraft mechanics and into the latest technology advances for the world of aviation. Gain the hands-on techniques and knowledge in areas like composite fabrication and repair, sheet metal, hydraulics, pneumatics, instrumentation, landing gear, piston and turbine engines and other aircraft systems. Learn the intricacies of the entire aircraft, gaining the skills to properly and efficiently troubleshoot and repair aircraft systems for both fixed wing and rotary aircraft. The training also includes aircraft electrical systems and more advanced aircraft electronics.
+Role	Team Member (Support and Maintenance)
+Technical Platform	Database : Oracle, Teradata, Mainframe ,SAP
+ETL Tool: Teradata Scripts, Informatica 9.6 ,
+Responsibilities	•	Monitoring the production runs & enhancement
+•	Analyzing the incidents and fixing the data issues
+•	Analyzing the problems raised by business and providing technical solution.
+•	Analysing the Change request raised for the enhancements.
+•	Preparing the solution definition document
+•	Coding and Unit Testing
+•	System Test Support
+•	UAT(User Acceptance Test) Support (UAT is a near Production Environment)
+
+
+Project # 1	TATA Consultancy Services
+Customer	PSCU
+Period	Oct 2013 to July 2014
+Description	MoPro ETL Analytics Program Application is a PSCU ETL based analytics application that deals with Extraction, Loading and   Transformations of Credit, Debit and Portfolio Business data at the credit union level. Reports provide users periodical view of data after every scheduled ETL execution process completes. The ETL report looks at analytics metrics, dashboards and functional performances of Debit, Credit and Portfolio business levels.
+Role	Team Member (Production Support and Maintenance)
+Technical Platform	Database : Oracle,Teradata
+ETL Tool: SAP BODS 4.0
+Responsibilities	•	Monitoring the production runs
+•	Analyzing the incidents and fixing the data issues
+•	Analyzing the problems raised by business and providing technical solution.
+•	Analyzing the Change request raised for the enhancements.
+•	Preparing the solution definition document
+•	Coding and Unit Testing
+•	System Test Support
+•	UAT(User Acceptance Test) Support (UAT is a near Production Environment)
+
+Project # 2	TATA Consultancy Services
+Customer :	Westpac
+Period  :	Sep,12- Oct,13
+Description :	SmartStream's TLM Trade Process Management software solutions address the post-trade allocation, confirmation, clearing and settlement needs of buy-side, sell-side and custody firms. The Market-leading solutions capable of reconciling the widest range of financial instruments, accounts, positions and processes on a single platform.
+Role Responsibilities :	•	Solution Designer Leader.
+•	Involved in ETL design.
+•	ETL Test case based on Business requirements.
+Solution Environment : 	Oracle 10g, UNIX, Edit plus
+Tools  : 	Informatica Powercenter 9.1, Control-M, SQL server
+
+
+Project # 3	Cognizant Technology Solutions
+Customer :	BCBSM
+Period :	Apr,11- Jul,12
+Description :	Blue Cross Blue Shield of MI (BCBSM) facilitates with the Electronic Data Feeds - EDF (files) to its vendors/customers upon their request. EDF application assists BCBSM to provide necessary information to its vendors/customers on various subject areas – Member, Medical Claim, Pharmacy, Dental, Vision, Hearing and Lab. EDF application will either run on on-demand/weekly/bi-weekly/monthly/quarterly/yearly basis. BCBSM will have a standing agreement with its vendors/customer to maintain the Standard Interface layout with what information could be shared from EDW.
+Role Responsibilities :	•	As Senior Designer 
+•	Designed and developed Informatica mappings
+•	ETL sessions based on requirements mapping. 
+Solution Environment : 	Oracle 10g, DB2
+Tools  : 	Informatica Powercenter 8.6, UNIX, Toad
+
+Project # 4	 Hexaware Technologies LTD. 
+Customer :	UNISYS
+Period :	Apr,10- Mar,11
+Description :	Unisys Corporation (Unisys) is a worldwide information technology (IT) company, which provides a portfolio of IT services, software and technology. It specializes in helping clients secure their operations, increase the efficiency and utilization of their data centers, improve support to their end users and constituents, and modernize their enterprise applications.
+Role Responsibilities :	•	As Senior Designer 
+•	Designed and developed Informatica mappings
+•	ETL sessions based on requirements mapping. 
+Solution Environment : 	Oracle 10g, SQL Server 2005, SAP
+Tools  : 	Informatica Powercenter 9.1
+
+Project # 5	UST Global  Pvt Ltd
+Customer :	H&R Block
+Period :	Oct,09- Mar,10
+Description :	H&R Block’s master data is located in disparate systems in the form of different domains such as Tax Professional data, Employee data, Customer data, and office hierarchy data.  The data is either distributed manually or automatically to multiple tax or non-tax applications on regular or adhoc basis. These data may be inconsistent, redundant and there may be few sources are treated as trusted data source.  
+Role
+Responsibilities 	•	As Senior Designer 
+•	Designed and developed Informatica mappings
+•	ETL sessions based on requirements mapping. 
+Solution Environment : 	Oracle 10g, NETEZZA, SQL Server 2005
+Tools  : 	Informatica, NETEZZA, UNIX
+
+Project # 6	UST Global  Pvt Ltd
+Customer   :	WellPoint
+Period         :	Jul,06- Sep,09
+Description :	Specification Claims Processing:
+This project is to design a new application to automate the process to request/receive the claims history information used to support the member outreach program for new clients. The process will extract the retail claims for particular drugs so that specialty can support certain mailings. The customer, client, group, coverage, Status and extract date criteria will be provided to the Client system.
+Role Responsibilities :	•	As Senior Designer 
+•	Designed and developed Informatica mappings
+•	ETL sessions based on requirements mapping. 
+Solution Environment : 	Oracle 10g, Mainframe
+Tools  : 	Informatica Powercenter 9.1, UNIX
+
+
+
